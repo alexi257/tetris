@@ -1,0 +1,30 @@
+\doxysection{block.\+h}
+\hypertarget{block_8h_source}{}\label{block_8h_source}\index{src/block.h@{src/block.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}pozycje.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}kolor.h"{}}}
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }Block\ \{}
+\DoxyCodeLine{00008\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00009\ \ \ \ \ Block();}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_block_a137e1226fa6043ce6b5c914438ac76bd}{Rysuj}}(\textcolor{keywordtype}{int}\ przesuniecieX,\ \textcolor{keywordtype}{int}\ przesuniecieY);}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_block_a69cd73029bab7619e5d48aa6f319504c}{Przesun}}(\textcolor{keywordtype}{int}\ wiersze,\ \textcolor{keywordtype}{int}\ kolumny);}
+\DoxyCodeLine{00015\ \ \ \ \ std::vector<Pozycje>\ \doxymbox{\hyperlink{class_block_af87f716012da3383a063d392b0684f5f}{PobierzPozycjeKomorek}}();}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_block_a640dad5fdfb3b03c628c3aee7d662da3}{Obroc}}();}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_block_af924cb71b0b6e2c0befa0cec4a8a87f1}{CofnijObrot}}();}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{int}\ id;}
+\DoxyCodeLine{00021\ \ \ \ \ std::map<int,\ std::vector<Pozycje>>\ komorki;}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{int}\ wielk\_komorki;}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{int}\ stan\_rotacji;}
+\DoxyCodeLine{00026\ \ \ \ \ std::vector<Color>\ kolory;}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{int}\ przes\_wiersza;}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{int}\ przes\_kolumny;}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \};}
+
+\end{DoxyCode}

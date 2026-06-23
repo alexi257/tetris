@@ -1,0 +1,31 @@
+\doxysection{grid.\+h}
+\hypertarget{grid_8h_source}{}\label{grid_8h_source}\index{src/grid.h@{src/grid.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <raylib.h>}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00006\ \textcolor{keyword}{class\ }Siatka\ \{}
+\DoxyCodeLine{00007\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00008\ \ \ \ \ Siatka();}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_siatka_acecdf646be3f1c750c05b2ac36868dfe}{Inicjalizuj}}();}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_siatka_a832348f662492c4094516e78596ce198}{Print}}();}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_siatka_a8b13f2db4a05d3aba06e6f3b703e2a12}{Rysuj}}();}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_siatka_a5e1a88ad4af667e8542f947771d7f43a}{KomorkaNaZewnatrz}}(\textcolor{keywordtype}{int}\ wiersz,\ \textcolor{keywordtype}{int}\ kolumna);}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_siatka_a39b872cd29b926b967327f779392b5b5}{CzyKomorkaPusta}}(\textcolor{keywordtype}{int}\ wiersz,\ \textcolor{keywordtype}{int}\ kolumna);}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_siatka_ae5ca985ac1a990509575317c81736a11}{UsunPelnyWiersz}}();}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{int}\ siatka[20][10];}
+\DoxyCodeLine{00022\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{bool}\ CzyWierszJestPelny(\textcolor{keywordtype}{int}\ wiersz);}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{void}\ WyczyscWiersz(\textcolor{keywordtype}{int}\ wiersz);}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ PrzesunWiersz(\textcolor{keywordtype}{int}\ wiersz,\ \textcolor{keywordtype}{int}\ ilosc\_wierszy);}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{int}\ ilosc\_wierszy;}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{int}\ ilosc\_kolumn;}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{int}\ wielk\_komorki;}
+\DoxyCodeLine{00033\ \ \ \ \ std::vector<Color>\ kolory;}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \};}
+
+\end{DoxyCode}

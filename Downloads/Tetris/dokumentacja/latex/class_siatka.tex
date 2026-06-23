@@ -1,0 +1,47 @@
+\doxysection{Siatka Class Reference}
+\hypertarget{class_siatka}{}\label{class_siatka}\index{Siatka@{Siatka}}
+
+
+Klasa zarzadzajaca siatka planszy.  
+
+
+
+
+{\ttfamily \+\#include $<$grid.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_siatka_acecdf646be3f1c750c05b2ac36868dfe}\label{class_siatka_acecdf646be3f1c750c05b2ac36868dfe} 
+void {\bfseries Inicjalizuj} ()
+\begin{DoxyCompactList}\small\item\em Wypelnia plansze zerami. \end{DoxyCompactList}\item 
+\Hypertarget{class_siatka_a832348f662492c4094516e78596ce198}\label{class_siatka_a832348f662492c4094516e78596ce198} 
+void {\bfseries Print} ()
+\begin{DoxyCompactList}\small\item\em Wypisuje stan siatki w konsoli (debug). \end{DoxyCompactList}\item 
+\Hypertarget{class_siatka_a8b13f2db4a05d3aba06e6f3b703e2a12}\label{class_siatka_a8b13f2db4a05d3aba06e6f3b703e2a12} 
+void {\bfseries Rysuj} ()
+\begin{DoxyCompactList}\small\item\em Rysuje plansze i zablokowane klocki. \end{DoxyCompactList}\item 
+\Hypertarget{class_siatka_a5e1a88ad4af667e8542f947771d7f43a}\label{class_siatka_a5e1a88ad4af667e8542f947771d7f43a} 
+bool {\bfseries Komorka\+Na\+Zewnatrz} (int wiersz, int kolumna)
+\begin{DoxyCompactList}\small\item\em Sprawdza, czy pozycja jest poza plansza. \end{DoxyCompactList}\item 
+\Hypertarget{class_siatka_a39b872cd29b926b967327f779392b5b5}\label{class_siatka_a39b872cd29b926b967327f779392b5b5} 
+bool {\bfseries Czy\+Komorka\+Pusta} (int wiersz, int kolumna)
+\begin{DoxyCompactList}\small\item\em Sprawdza, czy komorka ma wartosc 0. \end{DoxyCompactList}\item 
+\Hypertarget{class_siatka_ae5ca985ac1a990509575317c81736a11}\label{class_siatka_ae5ca985ac1a990509575317c81736a11} 
+int {\bfseries Usun\+Pelny\+Wiersz} ()
+\begin{DoxyCompactList}\small\item\em Usuwa pelne wiersze i przesuwa reszte w dol. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_siatka_a32335d8548955f0bb4958cc8e28cedd0}\label{class_siatka_a32335d8548955f0bb4958cc8e28cedd0} 
+int {\bfseries siatka} \+[20]\+\+[10]\+
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Klasa zarzadzajaca siatka planszy. 
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+src/\+grid.\+h\item 
+src/\+grid.\+cpp\end{DoxyCompactItemize}

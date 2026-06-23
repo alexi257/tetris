@@ -1,0 +1,53 @@
+\doxysection{Block Class Reference}
+\hypertarget{class_block}{}\label{class_block}\index{Block@{Block}}
+
+
+Klasa bazowa reprezentujaca pojedynczy klocek.  
+
+
+
+
+{\ttfamily \+\#include $<$block.\+h$>$}
+
+Inheritance diagram for Block:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_block}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_block_a137e1226fa6043ce6b5c914438ac76bd}\label{class_block_a137e1226fa6043ce6b5c914438ac76bd} 
+void {\bfseries Rysuj} (int przesuniecieX, int przesuniecieY)
+\begin{DoxyCompactList}\small\item\em Rysuje klocek na ekranie. \end{DoxyCompactList}\item 
+\Hypertarget{class_block_a69cd73029bab7619e5d48aa6f319504c}\label{class_block_a69cd73029bab7619e5d48aa6f319504c} 
+void {\bfseries Przesun} (int wiersze, int kolumny)
+\begin{DoxyCompactList}\small\item\em Przesuwa pozycje klocka na plansze. \end{DoxyCompactList}\item 
+\Hypertarget{class_block_af87f716012da3383a063d392b0684f5f}\label{class_block_af87f716012da3383a063d392b0684f5f} 
+std::\+vector$<$ \doxymbox{\hyperlink{class_pozycje}{Pozycje}} $>$ {\bfseries Pobierz\+Pozycje\+Komorek} ()
+\begin{DoxyCompactList}\small\item\em Zwraca realne pozycje komorek klocka. \end{DoxyCompactList}\item 
+\Hypertarget{class_block_a640dad5fdfb3b03c628c3aee7d662da3}\label{class_block_a640dad5fdfb3b03c628c3aee7d662da3} 
+void {\bfseries Obroc} ()
+\begin{DoxyCompactList}\small\item\em Obraca klocek w prawo. \end{DoxyCompactList}\item 
+\Hypertarget{class_block_af924cb71b0b6e2c0befa0cec4a8a87f1}\label{class_block_af924cb71b0b6e2c0befa0cec4a8a87f1} 
+void {\bfseries Cofnij\+Obrot} ()
+\begin{DoxyCompactList}\small\item\em Cofa ostatni obrot. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_block_a86f38c868a8dab090101db6492078071}\label{class_block_a86f38c868a8dab090101db6492078071} 
+int {\bfseries id}
+\item 
+\Hypertarget{class_block_a443e58a9ddcda92b1aad3a3543cb3ce5}\label{class_block_a443e58a9ddcda92b1aad3a3543cb3ce5} 
+std::\+map$<$ int, std::\+vector$<$ \doxymbox{\hyperlink{class_pozycje}{Pozycje}} $>$ $>$ {\bfseries komorki}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Klasa bazowa reprezentujaca pojedynczy klocek. 
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+src/\+block.\+h\item 
+src/\+block.\+cpp\end{DoxyCompactItemize}

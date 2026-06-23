@@ -1,0 +1,17 @@
+\doxysection{ranking.\+h}
+\hypertarget{ranking_8h_source}{}\label{ranking_8h_source}\index{src/ranking.h@{src/ranking.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_wynik_gracza}{WynikGracza}}\ \{}
+\DoxyCodeLine{00006\ \ \ \ \ std::string\ imie;}
+\DoxyCodeLine{00007\ \ \ \ \ \textcolor{keywordtype}{int}\ punkty;}
+\DoxyCodeLine{00008\ \};}
+\DoxyCodeLine{00010\ std::vector<WynikGracza>\ WczytajRanking();}
+\DoxyCodeLine{00012\ \textcolor{keywordtype}{void}\ ZapiszRanking(\textcolor{keyword}{const}\ std::vector<WynikGracza>\&\ ranking);}
+\DoxyCodeLine{00014\ \textcolor{keywordtype}{void}\ DodajDoRankingu(std::string\ imie,\ \textcolor{keywordtype}{int}\ punkty);}
+\DoxyCodeLine{00016\ \textcolor{keywordtype}{int}\ PobierzNajlepszyWynik();}
+
+\end{DoxyCode}

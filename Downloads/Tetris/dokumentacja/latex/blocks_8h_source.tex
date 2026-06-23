@@ -1,0 +1,84 @@
+\doxysection{blocks.\+h}
+\hypertarget{blocks_8h_source}{}\label{blocks_8h_source}\index{src/blocks.h@{src/blocks.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}block.h"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}pozycje.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{keyword}{class\ }LBlock:\textcolor{keyword}{public}\ Block\{}
+\DoxyCodeLine{00006\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00007\ \ \ \ \ LBlock()\{}
+\DoxyCodeLine{00008\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{id}\ =\ 1;}
+\DoxyCodeLine{00009\ \ \ \ \ \ \ \ \ komorki[0]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,2),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2)\};}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ komorki[1]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,2)\};}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ komorki[2]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,0)\};}
+\DoxyCodeLine{00012\ \ \ \ \ \ \ \ \ komorki[3]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_block_a69cd73029bab7619e5d48aa6f319504c}{Przesun}}(0,3);}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \ \ \ \ \}}
+\DoxyCodeLine{00016\ \};}
+\DoxyCodeLine{00018\ \textcolor{keyword}{class\ }JBlock:\textcolor{keyword}{public}\ Block\{}
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00020\ \ \ \ \ JBlock()\{}
+\DoxyCodeLine{00021\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{id}\ =\ 2;}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ komorki[0]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2)\};}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ komorki[1]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,2),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ komorki[2]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,2)\};}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ komorki[3]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,0),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_block_a69cd73029bab7619e5d48aa6f319504c}{Przesun}}(0,3);}
+\DoxyCodeLine{00027\ \ \ \ \ \}}
+\DoxyCodeLine{00028\ \};}
+\DoxyCodeLine{00030\ \textcolor{keyword}{class\ }IBlock:\textcolor{keyword}{public}\ Block\{}
+\DoxyCodeLine{00031\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00032\ \ \ \ \ IBlock()\{}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{id}\ =\ 3;}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ komorki[0]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,3)\};}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ komorki[1]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,2),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(3,2)\};}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ komorki[2]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,3)\};}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ komorki[3]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(3,1)\};}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_block_a69cd73029bab7619e5d48aa6f319504c}{Przesun}}(-\/1,3);}
+\DoxyCodeLine{00039\ \ \ \ \ \}}
+\DoxyCodeLine{00040\ \};}
+\DoxyCodeLine{00042\ \textcolor{keyword}{class\ }OBlock:\textcolor{keyword}{public}\ Block\{}
+\DoxyCodeLine{00043\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00044\ \ \ \ \ OBlock()\{}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{id}\ =\ 4;}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ komorki[0]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1)\};}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_block_a69cd73029bab7619e5d48aa6f319504c}{Przesun}}(0,4);}
+\DoxyCodeLine{00048\ \ \ \ \ \}}
+\DoxyCodeLine{00049\ \};}
+\DoxyCodeLine{00051\ \textcolor{keyword}{class\ }SBlock:\textcolor{keyword}{public}\ Block\{}
+\DoxyCodeLine{00052\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00053\ \ \ \ \ SBlock()\{}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{id}\ =\ 5;}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ komorki[0]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,2),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1)\};}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ komorki[1]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,2)\};}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ komorki[2]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,0),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ komorki[3]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_block_a69cd73029bab7619e5d48aa6f319504c}{Przesun}}(0,3);}
+\DoxyCodeLine{00060\ \ \ \ \ \}}
+\DoxyCodeLine{00061\ \};}
+\DoxyCodeLine{00063\ \textcolor{keyword}{class\ }TBlock:\textcolor{keyword}{public}\ Block\{}
+\DoxyCodeLine{00064\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00065\ \ \ \ \ TBlock()\{}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{id}\ =\ 6;}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ komorki[0]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2)\};}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ komorki[1]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ komorki[2]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ komorki[3]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_block_a69cd73029bab7619e5d48aa6f319504c}{Przesun}}(0,3);}
+\DoxyCodeLine{00072\ \ \ \ \ \}}
+\DoxyCodeLine{00073\ \};}
+\DoxyCodeLine{00075\ \textcolor{keyword}{class\ }ZBlock:\textcolor{keyword}{public}\ Block\{}
+\DoxyCodeLine{00076\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00077\ \ \ \ \ ZBlock()\{}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{id}\ =\ 7;}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ komorki[0]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2)\};}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ komorki[1]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,2),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,2),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1)\};}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ komorki[2]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,1\ ),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,2)\};}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ komorki[3]\ =\ \{\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(0,1),\doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,0),\ \ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(1,1),\ \doxymbox{\hyperlink{class_pozycje}{Pozycje}}(2,0)\};}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_block_a69cd73029bab7619e5d48aa6f319504c}{Przesun}}(0,3);}
+\DoxyCodeLine{00084\ \ \ \ \ \}}
+\DoxyCodeLine{00085\ \};}
+
+\end{DoxyCode}

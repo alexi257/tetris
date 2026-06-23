@@ -1,0 +1,46 @@
+\doxysection{OBlock Class Reference}
+\hypertarget{class_o_block}{}\label{class_o_block}\index{OBlock@{OBlock}}
+
+
+Klasa reprezentujaca klocek O.  
+
+
+
+
+{\ttfamily \+\#include $<$blocks.\+h$>$}
+
+Inheritance diagram for OBlock:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_o_block}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{class_block}{Block}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Rysuj} (int przesuniecieX, int przesuniecieY)
+\begin{DoxyCompactList}\small\item\em Rysuje klocek na ekranie. \end{DoxyCompactList}\item 
+void {\bfseries Przesun} (int wiersze, int kolumny)
+\begin{DoxyCompactList}\small\item\em Przesuwa pozycje klocka na plansze. \end{DoxyCompactList}\item 
+std::\+vector$<$ \doxymbox{\hyperlink{class_pozycje}{Pozycje}} $>$ {\bfseries Pobierz\+Pozycje\+Komorek} ()
+\begin{DoxyCompactList}\small\item\em Zwraca realne pozycje komorek klocka. \end{DoxyCompactList}\item 
+void {\bfseries Obroc} ()
+\begin{DoxyCompactList}\small\item\em Obraca klocek w prawo. \end{DoxyCompactList}\item 
+void {\bfseries Cofnij\+Obrot} ()
+\begin{DoxyCompactList}\small\item\em Cofa ostatni obrot. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{class_block}{Block}}}
+\begin{DoxyCompactItemize}
+\item 
+int {\bfseries id}
+\item 
+std::\+map$<$ int, std::\+vector$<$ \doxymbox{\hyperlink{class_pozycje}{Pozycje}} $>$ $>$ {\bfseries komorki}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Klasa reprezentujaca klocek O. 
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+src/\+blocks.\+h\end{DoxyCompactItemize}

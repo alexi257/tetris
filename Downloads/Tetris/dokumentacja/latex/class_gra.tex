@@ -1,0 +1,62 @@
+\doxysection{Gra Class Reference}
+\hypertarget{class_gra}{}\label{class_gra}\index{Gra@{Gra}}
+
+
+Glowna klasa kontrolujaca logike rozgrywki i stany gry.  
+
+
+
+
+{\ttfamily \+\#include $<$game.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_gra_a382ef6dfc18ed36ebd7567d7afa18765}\label{class_gra_a382ef6dfc18ed36ebd7567d7afa18765} 
+\doxymbox{\hyperlink{class_block}{Block}} {\bfseries Wylosuj\+Block} ()
+\begin{DoxyCompactList}\small\item\em Losuje kolejny klocek z puli bez powtorek. \end{DoxyCompactList}\item 
+\Hypertarget{class_gra_acb34bf377c16a8e60ca94b9fcd9029b3}\label{class_gra_acb34bf377c16a8e60ca94b9fcd9029b3} 
+std::\+vector$<$ \doxymbox{\hyperlink{class_block}{Block}} $>$ {\bfseries Pobierz\+Blocki} ()
+\begin{DoxyCompactList}\small\item\em Pobiera zestaw 7 podstawowych klockow. \end{DoxyCompactList}\item 
+\Hypertarget{class_gra_a4e0bc43802015abe76cbb5fb75386bb9}\label{class_gra_a4e0bc43802015abe76cbb5fb75386bb9} 
+void {\bfseries Rysuj} ()
+\begin{DoxyCompactList}\small\item\em rysuje siatke oraz obecny i nastepny klocek \end{DoxyCompactList}\item 
+\Hypertarget{class_gra_a304114747ac71fc93e908ad1a42f7204}\label{class_gra_a304114747ac71fc93e908ad1a42f7204} 
+void {\bfseries Obsluga\+Wejsc} ()
+\begin{DoxyCompactList}\small\item\em Obsluguje nacisniecia klawiszy przez gracza. \end{DoxyCompactList}\item 
+\Hypertarget{class_gra_ac524e9589684daf727fa1475b47534c1}\label{class_gra_ac524e9589684daf727fa1475b47534c1} 
+void {\bfseries Przesun\+Lewo} ()
+\begin{DoxyCompactList}\small\item\em Ruch klocka w lewo. \end{DoxyCompactList}\item 
+\Hypertarget{class_gra_a42aadd0ec29ba71fa0c2508cce9d71cb}\label{class_gra_a42aadd0ec29ba71fa0c2508cce9d71cb} 
+void {\bfseries Przesun\+Prawo} ()
+\begin{DoxyCompactList}\small\item\em Ruch klocka w prawo. \end{DoxyCompactList}\item 
+\Hypertarget{class_gra_abf5cd293a6cf3fe807ca023da6745e30}\label{class_gra_abf5cd293a6cf3fe807ca023da6745e30} 
+void {\bfseries Przesun\+Dol} ()
+\begin{DoxyCompactList}\small\item\em Ruch klocka w dol. \end{DoxyCompactList}\item 
+\Hypertarget{class_gra_a6481bfc2fc8d198fe902a5faea99b852}\label{class_gra_a6481bfc2fc8d198fe902a5faea99b852} 
+void {\bfseries Resetuj} ()
+\begin{DoxyCompactList}\small\item\em Resetuje stan gry po przegranej. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_gra_ab53bf070a22cbec3169e1faff6099acc}\label{class_gra_ab53bf070a22cbec3169e1faff6099acc} 
+\doxymbox{\hyperlink{class_siatka}{Siatka}} {\bfseries siatka}
+\item 
+\Hypertarget{class_gra_a15444a257ad9368fa20d8f60fb2b643e}\label{class_gra_a15444a257ad9368fa20d8f60fb2b643e} 
+bool {\bfseries aktywuj\+\_\+efekt\+\_\+tetris}
+\item 
+\Hypertarget{class_gra_ab5bf22e5c8c559a7f132dd20b3181d8f}\label{class_gra_ab5bf22e5c8c559a7f132dd20b3181d8f} 
+bool {\bfseries game\+\_\+over}
+\item 
+\Hypertarget{class_gra_a0f56bd80c6ec6d53ac77e9a9862f88b6}\label{class_gra_a0f56bd80c6ec6d53ac77e9a9862f88b6} 
+int {\bfseries wynik}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Glowna klasa kontrolujaca logike rozgrywki i stany gry. 
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+src/\+game.\+h\item 
+src/\+game.\+cpp\end{DoxyCompactItemize}
